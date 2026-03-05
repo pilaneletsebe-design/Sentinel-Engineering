@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Capability & Standards</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+<div class="logo">⚡ SENTINEL ENGINEERING</div>
+</header>
+
+<section class="section">
+
+<h1>Capability & Standards</h1>
+
+<ul>
+
+<li>Standards-aligned execution</li>
+
+<li>Structured technical documentation</li>
+
+<li>Risk-based engineering approach</li>
+
+<li>Compliance with mining industry electrical regulations</li>
+
+</ul>
+
+</section>
+
+<footer>
+© 2026 Sentinel Engineering
+</footer>
+
+</body>
+</html>

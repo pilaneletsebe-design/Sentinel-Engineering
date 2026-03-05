@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Services - Sentinel Engineering</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+<div class="logo">⚡ SENTINEL ENGINEERING</div>
+</header>
+
+<section class="section">
+
+<h1>Services</h1>
+
+<h3>Protection Relay Testing</h3>
+<p>Protection system verification and secondary injection testing.</p>
+
+<h3>Compliance Audits</h3>
+<p>Electrical compliance and standards auditing.</p>
+
+<h3>Commissioning</h3>
+<p>Electrical installation commissioning and validation.</p>
+
+<h3>Technical Support</h3>
+<p>Fault investigation and root cause analysis.</p>
+
+</section>
+
+<footer>
+© 2026 Sentinel Engineering
+</footer>
+
+</body>
+</html>

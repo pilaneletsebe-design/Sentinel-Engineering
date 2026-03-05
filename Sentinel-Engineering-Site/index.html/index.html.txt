@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Sentinel Engineering</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">⚡ SENTINEL ENGINEERING</div>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="services.html">Services</a>
+<a href="capability.html">Capability</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<h1>Electrical Engineering Specialists</h1>
+
+<p>
+Sentinel Engineering delivers disciplined, standards-driven electrical engineering services focused on protection systems, compliance, and operational reliability within mining and industrial environments.
+</p>
+
+<br>
+
+<a class="btn" href="contact.html">Contact Us</a>
+
+</section>
+
+<section class="section">
+
+<h2>About Sentinel Engineering</h2>
+
+<p>
+Sentinel Engineering is a South African electrical engineering company specialising in protection systems, compliance auditing, testing and technical support in mining and industrial environments.
+</p>
+
+</section>
+
+<section class="section services">
+
+<h2>Our Services</h2>
+
+<div class="service-grid">
+
+<div class="card">
+<h3>Protection Relay Testing</h3>
+<p>Secondary injection testing and protection scheme validation.</p>
+</div>
+
+<div class="card">
+<h3>Compliance Audits</h3>
+<p>Standards aligned electrical compliance assessments.</p>
+</div>
+
+<div class="card">
+<h3>Commissioning</h3>
+<p>Electrical installation commissioning and system validation.</p>
+</div>
+
+<div class="card">
+<h3>Technical Support</h3>
+<p>Fault investigation and engineering advisory services.</p>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+© 2026 Sentinel Engineering | All Rights Reserved
+
+</footer>
+
+<a class="whatsapp" href="https://wa.me/27700000000">W</a>
+
+</body>
+</html>

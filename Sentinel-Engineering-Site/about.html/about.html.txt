@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>About - Sentinel Engineering</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">⚡ SENTINEL ENGINEERING</div>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="services.html">Services</a>
+<a href="capability.html">Capability</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+</header>
+
+<section class="section">
+
+<h1>About Sentinel Engineering</h1>
+
+<p>
+We operate within technically demanding environments where electrical integrity is critical to operational safety and reliability.
+</p>
+
+<p>
+Our engineers deliver structured testing, documentation and compliance aligned with national and international standards.
+</p>
+
+</section>
+
+<footer>
+© 2026 Sentinel Engineering
+</footer>
+
+</body>
+</html>

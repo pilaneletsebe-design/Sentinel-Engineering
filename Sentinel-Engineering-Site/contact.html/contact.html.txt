@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Contact Sentinel Engineering</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">⚡ SENTINEL ENGINEERING</div>
+
+</header>
+
+<section class="section contact-grid">
+
+<div>
+
+<h2>Contact Information</h2>
+
+<p>Email: info@sentinelengineering.co.za</p>
+
+<p>Phone: +27 XX XXX XXXX</p>
+
+<p>Location: South Africa</p>
+
+</div>
+
+<div>
+
+<h2>Send Us a Message</h2>
+
+<form>
+
+<input type="text" placeholder="Your Name">
+
+<input type="email" placeholder="Your Email">
+
+<textarea rows="5" placeholder="Message"></textarea>
+
+<button type="submit">Send Message</button>
+
+</form>
+
+</div>
+
+</section>
+
+<footer>
+
+© 2026 Sentinel Engineering
+
+</footer>
+
+</body>
+</html>
